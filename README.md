@@ -2,7 +2,7 @@
 
 A classic memory-sequence game built with vanilla HTML, CSS, and JavaScript.
 
-**Live Demo:** https://mdsaimon0114.github.io/simon-says/ *(available after enabling GitHub Pages)*
+**Live Demo:** https://mdsaimon0114.github.io/simon-says/
 
 ## What It Does
 
