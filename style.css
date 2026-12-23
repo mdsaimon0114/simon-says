@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #06130e;
+  background-image: radial-gradient(
+    ellipse 70% 55% at 50% 0%,
+    rgba(16, 201, 129, 0.14),
+    transparent 70%
+  );
+  color: #f4faf7;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  min-height: 100vh;
+  padding: 24px 16px;
+  font-family: "Inter", system-ui, sans-serif;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+h1 {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #f4faf7;
+}
+
+h3 {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #34d399;
+  background-color: rgba(16, 201, 129, 0.1);
+  border: 1px solid rgba(16, 201, 129, 0.28);
+}
+
+h2 {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #a8bfb4;
+  min-height: 2.2em;
+}
+
+h2 b {
+  color: #34d399;
+  font-weight: 600;
+}
+
+h2 i {
+  font-style: normal;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 8px;
+  padding: 18px;
+  border-radius: 24px;
+  background-color: rgba(15, 35, 27, 0.88);
+  border: 1px solid rgba(167, 243, 208, 0.17);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 20px 44px -22px rgba(0, 0, 0, 0.72);
+}
+
+.line-one,
+.line-two {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.btn {
+  height: 150px;
+  width: 150px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.82);
+  cursor: pointer;
+  user-select: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition:
+    background-color 0.15s ease,
+    transform 0.12s ease,
+    box-shadow 0.15s ease,
+    color 0.15s ease;
+}
+
+.btn:hover {
+  transform: scale(1.02);
+}
+
+.yellow {
+  background-color: #c9971a;
+}
+
+.red {
+  background-color: #b83243;
+}
+
+.green {
+  background-color: #087a50;
+}
+
+.blue {
+  background-color: #2563ab;
+}
+
+.btn.flash {
+  background-color: #f4faf7;
+  color: #06130e;
+  box-shadow: 0 0 28px rgba(244, 250, 247, 0.55);
+  transform: scale(1.03);
+}
+
+.btn.userFlash {
+  background-color: #f97316;
+  color: #06130e;
+  box-shadow: 0 0 28px rgba(249, 115, 22, 0.55);
+  transform: scale(0.97);
+}
+
+@media (max-width: 420px) {
+  .btn-container {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .line-one,
+  .line-two {
+    gap: 12px;
+  }
+
+  .btn {
+    height: 124px;
+    width: 124px;
+  }
+}
